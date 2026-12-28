@@ -1,27 +1,14 @@
-# Wow, hi there! 👋 Welcome to my Github profile.
+# Hi, I'm Pedro Oliveira! 👋
 
-![visitors](https://visitor-badge.glitch.me/badge?page_id=Phzera.Phzera&left_color=green&right_color=red)
+FPGA Design Engineer based in the Netherlands, working at the intersection of RTL design, high-speed interfaces, and hardware–software integration. Currently at **Qualinx B.V.**
 
-## About me
-- 😄 Pronouns: He/Him
+- **Focus:** RTL architecture (`SystemVerilog`, `Verilog`, `VHDL`), SoC/AXI4 integration, high-speed serial links, and embedded Linux systems.
+- **Background:** Former Lead Digital Design Engineer at **Cadence** (RISC-V RVC extension, APB CSR design/verification) and FPGA Engineer at **Lumentum** (optical systems and real-time data acquisition for synchrotron X-ray detectors).
+- **Collaboration:** Open to contributing to open-source FPGA, RISC-V, and hardware verification projects.
 
- I'm **Pedro Henrique**, PH or just Pedro :grinning:, an **FPGA Design Engineer** at [Pitec](https://www.pitec.co), living in _Campinas(SP), Brazil_.
- 
-- 🔭 I’m currently working on development of **PIMEGA X-Ray Detectors**  and systems for scientific research.
-- 👯 I’m looking to collaborate on **open source FPGA** projects. If you are currently looking for collaborators for your GH repository, don't hesitate to contact me.
-- 🌱 I’m currently learning **Zynq** and *SoC design flows*
-
-## Personal Interests
-- I really enjoy headbanging, even knowing I have no hair enough, but I just love to listen to metalcore, groovymetal, thrash metal and others :musical_score:
-- I love playing electric guitar :guitar:
-- I love watching movies: thriller, horror, dramas and sci-fi are my favorite genres :movie_camera: 
-- I am Xbox player: Call me to play Dead by Daylight, Call of Duty or Battlefield, I'm sure we can rock and have fun together :video_game:
-
-### 📫 How to reach me:
-- email
-- linkedin
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Phzera&layout=compact)](https://github.com/Phzera/github-readme-stats)
+#### Reach me
+- [LinkedIn](https://www.linkedin.com/in/oliveirapedro0811/)
+- Email: `ph.telecom@outlook.com`
             
 <!--
 **Phzera/Phzera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
