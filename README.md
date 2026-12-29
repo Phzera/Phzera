@@ -1,9 +1,9 @@
 # Hi, I'm Pedro Oliveira! 👋
 
-FPGA Design Engineer based in the Netherlands, working at the intersection of RTL design, high-speed interfaces, and hardware–software integration. Currently at **Qualinx B.V.**
+FPGA Design Engineer based in the Netherlands, working at the intersection of RTL design, high-speed interfaces, and hardware–software integration. 
 
 - **Focus:** RTL architecture (`SystemVerilog`, `Verilog`, `VHDL`), SoC/AXI4 integration, high-speed serial links, and embedded Linux systems.
-- **Background:** Former Lead Digital Design Engineer at **Cadence** (RISC-V RVC extension, APB CSR design/verification) and FPGA Engineer at **Lumentum** (optical systems and real-time data acquisition for synchrotron X-ray detectors).
+- **Background:** Former FPGA Engineer at **Lumentum** (optical systems and real-time data acquisition for synchrotron X-ray detectors) and Lead Digital Design Engineer at **Cadence** (RISC-V RVC extension, APB CSR design/verification).  Currently at **Qualinx B.V.** as FPGA Design Engineer.
 - **Collaboration:** Open to contributing to open-source FPGA, RISC-V, and hardware verification projects.
 
 #### Reach me
